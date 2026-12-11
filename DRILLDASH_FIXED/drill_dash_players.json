@@ -1,0 +1,10 @@
+{
+    "gadis": {
+        "name": "gadis",
+        "best_scores": {
+            "EASY": 0,
+            "MEDIUM": 0,
+            "HARD": 0
+        }
+    }
+}
