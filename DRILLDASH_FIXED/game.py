@@ -1,4 +1,4 @@
-"""Math Drop - file utama game."""
+"""Drill Dash - file utama game."""
 import pygame
 import random
 import sys
