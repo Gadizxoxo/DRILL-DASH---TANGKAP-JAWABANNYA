@@ -27,4 +27,4 @@ Letakkan file musik MP3 yang kamu punya izin untuk gunakan di folder yang sama
 dengan `game.py`, dengan nama file yang ditetapkan di `music.py`.
 Jika file musik tidak ada, game tetap bisa dijalankan tanpa musik.
 
-Jangan unggah file musik berhak cipta ke GitHub kecuali kamu memiliki izin/lisensinya.
+
