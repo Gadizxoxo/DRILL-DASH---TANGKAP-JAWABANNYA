@@ -1,4 +1,4 @@
-# Math Drop / DrillDash
+# DrillDash
 
 ## Menjalankan game
 1. Pastikan Python sudah terpasang.
@@ -22,7 +22,7 @@
 - `storage.py`: penyimpanan pemain dan skor terbaik Easy/Medium/Hard.
 - `music.py`: pengelolaan musik latar.
 
-File `math_drop_players.json` dibuat otomatis setelah pemain didaftarkan.
+File `drill_dash_players.json` dibuat otomatis setelah pemain didaftarkan.
 Letakkan file musik MP3 yang kamu punya izin untuk gunakan di folder yang sama
 dengan `game.py`, dengan nama file yang ditetapkan di `music.py`.
 Jika file musik tidak ada, game tetap bisa dijalankan tanpa musik.
